@@ -44,6 +44,7 @@ html,body{
     border: 2px solid transparent;
     transition: all  0.25s ease ;
     cursor: pointer;
+    
 }
 #one:checked ~  label.first,
 #two:checked ~  label.second,
@@ -51,6 +52,7 @@ html,body{
 {
     border-color: #8e49e8;
     background: #d5bbf7;
+    
 } 
  
 .card label.box:hover{
@@ -93,6 +95,7 @@ html,body{
     cursor: pointer;
     opacity: 0.5;
     pointer-events: none;
+    transition: all 0.3s ease;
 }
 #one:checked ~ .pay,
 #two:checked ~ .pay,
